@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <title>معرض الغزالي العقارية - شركة الغزالي العقارية</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="gallery.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="top-bar-content">
+            <div class="social-icons">
+                <a href="#" class="social-icon"><i class="fab fa-tiktok"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-x-twitter"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+            </div>
+            <div class="contact-info">
+                <a href="https://wa.me/966540005534" class="contact-item">
+                    <i class="fab fa-whatsapp"></i>
+                    <span>0540005534</span>
+                </a>
+                <a href="tel:0509509022" class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <span>0509509022</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Navigation Bar - Sticky -->
+    <nav class="main-navbar sticky-navbar">
+        <div class="navbar-content">
+            <div class="navbar-left">
+                <button class="btn-book-now">احجز الآن</button>
+                <a href="tel:0509509022" class="phone-link">
+                    <i class="fas fa-phone"></i>
+                    <span>0509509022</span>
+                </a>
+                <a href="https://wa.me/966509509022" class="btn-whatsapp">
+                    <i class="fab fa-whatsapp"></i>
+                    <span>واتساب</span>
+                </a>
+            </div>
+            
+            <div class="navbar-center">
+                <ul class="nav-links">
+                    <li><a href="index.html" class="nav-link">الرئيسية</a></li>
+                    <li><a href="projects.html" class="nav-link">المشاريع</a></li>
+                    <li><a href="sold-projects.html" class="nav-link">المباعة</a></li>
+                    <li><a href="under-construction.html" class="nav-link">تحت التنفيذ</a></li>
+                    <li><a href="districts.html" class="nav-link">الأحياء</a></li>
+                    <li><a href="gallery.html" class="nav-link active">المعرض</a></li>
+                    <li><a href="#" class="nav-link">حاسبة التمويل</a></li>
+                    <li><a href="blog.html" class="nav-link">المدونة</a></li>
+                    <li><a href="about.html" class="nav-link">من نحن</a></li>
+                    <li><a href="contact.html" class="nav-link">تواصل معنا</a></li>
+                </ul>
+            </div>
+
+            <div class="navbar-right">
+                <div class="logo">
+                    <img src="img/logooo.png" alt="شركة الغزالي العقارية" class="logo-image">
+                </div>
+                <button class="burger-menu" id="burgerMenu" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-overlay" id="mobileMenuOverlay"></div>
+        <div class="mobile-menu-content">
+            <div class="mobile-menu-header">
+                <img src="img/logooo.png" alt="شركة الغزالي العقارية" class="mobile-logo">
+                <button class="mobile-menu-close" id="mobileMenuClose" aria-label="Close">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <ul class="mobile-nav-links">
+                <li><a href="index.html" class="mobile-nav-link">الرئيسية</a></li>
+                <li><a href="projects.html" class="mobile-nav-link">المشاريع</a></li>
+                <li><a href="sold-projects.html" class="mobile-nav-link">المباعة</a></li>
+                <li><a href="under-construction.html" class="mobile-nav-link">تحت التنفيذ</a></li>
+                <li><a href="districts.html" class="mobile-nav-link">الأحياء</a></li>
+                <li><a href="gallery.html" class="mobile-nav-link active">المعرض</a></li>
+                <li><a href="calculator.html" class="mobile-nav-link">حاسبة التمويل</a></li>
+                <li><a href="blog.html" class="mobile-nav-link">المدونة</a></li>
+                <li><a href="about.html" class="mobile-nav-link">من نحن</a></li>
+                <li><a href="contact.html" class="mobile-nav-link">تواصل معنا</a></li>
+            </ul>
+            <div class="mobile-menu-actions">
+                <a href="tel:0509509022" class="mobile-phone-btn">
+                    <i class="fas fa-phone"></i>
+                    <span>0509509022</span>
+                </a>
+                <a href="https://wa.me/966509509022" class="mobile-whatsapp-btn">
+                    <i class="fab fa-whatsapp"></i>
+                    <span>واتساب</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Gallery Hero Section -->
+    <section class="gallery-hero">
+        <div class="gallery-hero-bg">
+            <div class="gallery-overlay"></div>
+            <div class="gallery-vignette"></div>
+            <div class="golden-particles"></div>
+            <div class="decorative-circles-gallery">
+                <div class="circle-gallery circle-1"></div>
+                <div class="circle-gallery circle-2"></div>
+                <div class="circle-gallery circle-3"></div>
+            </div>
+            <div class="golden-lines">
+                <div class="golden-line line-1"></div>
+                <div class="golden-line line-2"></div>
+            </div>
+            <div class="twinkling-stars">
+                <div class="star star-1"></div>
+                <div class="star star-2"></div>
+                <div class="star star-3"></div>
+                <div class="star star-4"></div>
+            </div>
+            <div class="spotlight"></div>
+        </div>
+
+        <div class="gallery-hero-container">
+            <!-- Top Badge -->
+            <div class="gallery-badge">
+                <i class="fas fa-star star-icon"></i>
+                <span>معرض الغزالي العقارية</span>
+                <i class="fas fa-camera camera-icon"></i>
+                <div class="badge-pulse-ring"></div>
+                <div class="badge-wave"></div>
+            </div>
+
+            <!-- Main Title -->
+            <h1 class="gallery-main-title">
+                <span class="title-word-1">اكتشف</span>
+                <span class="title-word-2">روعة التصميم</span>
+                <span class="title-word-3">في مشاريعنا</span>
+            </h1>
+
+            <!-- Description -->
+            <p class="gallery-description">
+                استعرض مجموعة من أجمل صور وفيديوهات مشاريعنا السكنية الفاخرة. كل صورة تحكي قصة <span class="highlight-gold-text">الجودة والإتقان</span>.
+            </p>
+
+            <!-- Action Buttons -->
+            <div class="gallery-buttons">
+                <a href="#" class="gallery-btn gallery-btn-photos">
+                    <div class="button-number">1</div>
+                    <div class="btn-number-circle">12</div>
+                    <i class="fas fa-camera btn-icon"></i>
+                    <span>12 + صورة</span>
+                    <div class="btn-glow btn-glow-blue"></div>
+                    <div class="btn-preview"></div>
+                </a>
+
+                <a href="#" class="gallery-btn gallery-btn-video">
+                    <div class="button-number">2</div>
+                    <div class="hd-badge">HD</div>
+                    <i class="fas fa-play btn-icon btn-icon-play"></i>
+                    <span>1+ فيديو</span>
+                    <div class="btn-glow btn-glow-purple"></div>
+                </a>
+
+                <a href="#" class="gallery-btn gallery-btn-interactive">
+                    <div class="button-number">3</div>
+                    <div class="new-badge">NEW</div>
+                    <i class="fas fa-vr-cardboard btn-icon"></i>
+                    <span>معرض تفاعلي</span>
+                    <div class="btn-glow btn-glow-gold"></div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Gallery Section -->
+    <section class="featured-gallery-section">
+        <div class="container">
+            <!-- Section Header -->
+            <div class="featured-gallery-header">
+                <div class="featured-title-wrapper">
+                    <i class="fas fa-star featured-star-icon"></i>
+                    <h2 class="featured-gallery-title">
+                        <span class="title-text">صور مميزة</span>
+                        <span class="title-count">25+ صورة</span>
+                    </h2>
+                    <div class="title-underline-gold"></div>
+                    <div class="decorative-dots">
+                        <span class="dot dot-1"></span>
+                        <span class="dot dot-2"></span>
+                        <span class="dot dot-3"></span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Image Carousel -->
+            <div class="gallery-carousel-wrapper">
+                <button class="carousel-nav-btn carousel-prev" aria-label="Previous">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+                
+                <div class="gallery-carousel" id="galleryCarousel">
+                    <div class="gallery-item">
+                        <div class="gallery-image-wrapper">
+                            <img src="img/193/فوتو/B/IMG_4114.jpg" alt="Project 194" class="gallery-image">
+                            <div class="image-overlay">
+                                <div class="project-name-overlay">
+                                    <i class="fas fa-building"></i>
+                                    <span>مشروع 194</span>
+                                </div>
+                                <div class="image-actions">
+                                    <button class="action-btn favorite-btn" aria-label="Add to favorites">
+                                        <i class="far fa-heart"></i>
+                                    </button>
+                                    <button class="action-btn share-btn" aria-label="Share">
+                                        <i class="fas fa-share-alt"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="image-badges">
+                                <span class="badge-new">جديد</span>
+                                <span class="badge-units">22 وحدة</span>
+                            </div>
+                            <div class="hover-overlay">
+                                <div class="hover-info">
+                                    <div class="info-item">
+                                        <i class="fas fa-home"></i>
+                                        <span>22 وحدة متاحة</span>
+                                    </div>
+                                    <div class="info-item">
+                                        <i class="fas fa-tag"></i>
+                                        <span>يبدأ من 820,000 ريال</span>
+                                    </div>
+                                    <a href="#" class="view-details-btn">عرض التفاصيل</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item">
+                        <div class="gallery-image-wrapper">
+                            <img src="img/171/84a1b59b-e756-40de-b436-070119872108.jpg" alt="Project 171" class="gallery-image">
+                            <div class="image-overlay">
+                                <div class="project-name-overlay">
+                                    <i class="fas fa-building"></i>
+                                    <span>مشروع 171</span>
+                                </div>
+                                <div class="image-actions">
+                                    <button class="action-btn favorite-btn" aria-label="Add to favorites">
+                                        <i class="far fa-heart"></i>
+                                    </button>
+                                    <button class="action-btn share-btn" aria-label="Share">
+                                        <i class="fas fa-share-alt"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="image-badges">
+                                <span class="badge-available">متوفر</span>
+                                <span class="badge-units">18 وحدة</span>
+                            </div>
+                            <div class="hover-overlay">
+                                <div class="hover-info">
+                                    <div class="info-item">
+                                        <i class="fas fa-home"></i>
+                                        <span>18 وحدة متاحة</span>
+                                    </div>
+                                    <div class="info-item">
+                                        <i class="fas fa-tag"></i>
+                                        <span>يبدأ من 780,000 ريال</span>
+                                    </div>
+                                    <a href="#" class="view-details-btn">عرض التفاصيل</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item gallery-item-video">
+                        <div class="gallery-image-wrapper">
+                            <img src="img/160/788ff633-12d1-4185-aaac-ed9eb0e70b1e.jpg" alt="Project Video" class="gallery-image">
+                            <div class="video-play-overlay">
+                                <button class="play-video-btn" aria-label="Play video">
+                                    <i class="fas fa-play"></i>
+                                </button>
+                            </div>
+                            <div class="image-overlay">
+                                <div class="project-name-overlay">
+                                    <i class="fas fa-video"></i>
+                                    <span>جولة في المشروع</span>
+                                </div>
+                            </div>
+                            <div class="image-badges">
+                                <span class="badge-video">فيديو</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item">
+                        <div class="gallery-image-wrapper">
+                            <img src="img/110/الفوتو/IMG_3135.jpg" alt="Project 178" class="gallery-image">
+                            <div class="image-overlay">
+                                <div class="project-name-overlay">
+                                    <i class="fas fa-building"></i>
+                                    <span>مشروع 178</span>
+                                </div>
+                                <div class="image-actions">
+                                    <button class="action-btn favorite-btn" aria-label="Add to favorites">
+                                        <i class="far fa-heart"></i>
+                                    </button>
+                                    <button class="action-btn share-btn" aria-label="Share">
+                                        <i class="fas fa-share-alt"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="image-badges">
+                                <span class="badge-units">20 وحدة</span>
+                            </div>
+                            <div class="hover-overlay">
+                                <div class="hover-info">
+                                    <div class="info-item">
+                                        <i class="fas fa-home"></i>
+                                        <span>20 وحدة متاحة</span>
+                                    </div>
+                                    <div class="info-item">
+                                        <i class="fas fa-tag"></i>
+                                        <span>يبدأ من 790,000 ريال</span>
+                                    </div>
+                                    <a href="#" class="view-details-btn">عرض التفاصيل</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item">
+                        <div class="gallery-image-wrapper">
+                            <img src="img/180/90d71c99-cb7a-4c41-a7e7-9ca766172bde.jpg" alt="Project Night" class="gallery-image">
+                            <div class="image-overlay">
+                                <div class="project-name-overlay">
+                                    <i class="fas fa-building"></i>
+                                    <span>مشروع 180</span>
+                                </div>
+                                <div class="image-actions">
+                                    <button class="action-btn favorite-btn" aria-label="Add to favorites">
+                                        <i class="far fa-heart"></i>
+                                    </button>
+                                    <button class="action-btn share-btn" aria-label="Share">
+                                        <i class="fas fa-share-alt"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="image-badges">
+                                <span class="badge-units">15 وحدة</span>
+                            </div>
+                            <div class="hover-overlay">
+                                <div class="hover-info">
+                                    <div class="info-item">
+                                        <i class="fas fa-home"></i>
+                                        <span>15 وحدة متاحة</span>
+                                    </div>
+                                    <div class="info-item">
+                                        <i class="fas fa-tag"></i>
+                                        <span>يبدأ من 750,000 ريال</span>
+                                    </div>
+                                    <a href="#" class="view-details-btn">عرض التفاصيل</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="carousel-nav-btn carousel-next" aria-label="Next">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+
+                <!-- Custom Scrollbar -->
+                <div class="custom-scrollbar">
+                    <div class="scrollbar-track">
+                        <div class="scrollbar-thumb"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Filter Buttons -->
+            <div class="gallery-filters">
+                <div class="filter-group-main">
+                    <button class="filter-btn filter-btn-active" data-filter="all">
+                        <i class="fas fa-th"></i>
+                        <span>الكل (13)</span>
+                    </button>
+                    <button class="filter-btn" data-filter="photos">
+                        <i class="fas fa-image"></i>
+                        <span>الصور (12)</span>
+                    </button>
+                    <button class="filter-btn" data-filter="videos">
+                        <i class="fas fa-video"></i>
+                        <span>الفيديوهات (1)</span>
+                    </button>
+                </div>
+
+                <div class="filter-group-secondary">
+                    <button class="filter-btn-secondary filter-btn-secondary-active" data-category="all">
+                        الكل
+                    </button>
+                    <button class="filter-btn-secondary" data-category="exterior">
+                        <i class="fas fa-building"></i>
+                        واجهات
+                    </button>
+                    <button class="filter-btn-secondary" data-category="interior">
+                        <i class="fas fa-home"></i>
+                        داخلي
+                    </button>
+                    <button class="filter-btn-secondary" data-category="exterior">
+                        <i class="fas fa-door-open"></i>
+                        خارجي
+                    </button>
+                    <button class="filter-btn-secondary" data-category="finishes">
+                        <i class="fas fa-paint-roller"></i>
+                        تشطيبات
+                    </button>
+                    <button class="filter-btn-secondary" data-category="tours">
+                        <i class="fas fa-walking"></i>
+                        جولات
+                    </button>
+                </div>
+
+                <div class="view-toggle">
+                    <button class="view-btn view-btn-grid active" data-view="grid" aria-label="Grid view">
+                        <i class="fas fa-th"></i>
+                    </button>
+                    <button class="view-btn view-btn-list" data-view="list" aria-label="List view">
+                        <i class="fas fa-list"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Gallery Grid -->
+            <div class="gallery-grid-section">
+                <div class="gallery-grid-small">
+                    <div class="gallery-grid-item">
+                        <div class="gallery-grid-image-wrapper">
+                            <img src="img/193/فوتو/B/IMG_4118.jpg" alt="Project" class="gallery-grid-image">
+                            <div class="grid-image-overlay">
+                                <div class="grid-project-name">مشروع 194</div>
+                                <button class="grid-favorite-btn">
+                                    <i class="far fa-heart"></i>
+                                </button>
+                            </div>
+                            <div class="grid-badge">22 وحدة</div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-grid-item">
+                        <div class="gallery-grid-image-wrapper">
+                            <img src="img/171/84a1b59b-e756-40de-b436-070119872108.jpg" alt="Project" class="gallery-grid-image">
+                            <div class="grid-image-overlay">
+                                <div class="grid-project-name">مشروع 171</div>
+                                <button class="grid-favorite-btn">
+                                    <i class="far fa-heart"></i>
+                                </button>
+                            </div>
+                            <div class="grid-badge">18 وحدة</div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-grid-item gallery-grid-item-video">
+                        <div class="gallery-grid-image-wrapper">
+                            <img src="img/160/788ff633-12d1-4185-aaac-ed9eb0e70b1e.jpg" alt="Video" class="gallery-grid-image">
+                            <div class="grid-video-overlay">
+                                <button class="grid-play-btn">
+                                    <i class="fas fa-play"></i>
+                                </button>
+                            </div>
+                            <div class="grid-image-overlay">
+                                <div class="grid-project-name">جولة في المشروع</div>
+                            </div>
+                            <div class="grid-badge grid-badge-video">فيديو</div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-grid-item">
+                        <div class="gallery-grid-image-wrapper">
+                            <img src="img/110/الفوتو/IMG_3136.jpg" alt="Project" class="gallery-grid-image">
+                            <div class="grid-image-overlay">
+                                <div class="grid-project-name">مشروع 178</div>
+                                <button class="grid-favorite-btn">
+                                    <i class="far fa-heart"></i>
+                                </button>
+                            </div>
+                            <div class="grid-badge">20 وحدة</div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-grid-item">
+                        <div class="gallery-grid-image-wrapper">
+                            <img src="img/181/90d71c99-cb7a-4c41-a7e7-9ca766172bde.jpg" alt="Project" class="gallery-grid-image">
+                            <div class="grid-image-overlay">
+                                <div class="grid-project-name">مشروع 180</div>
+                                <button class="grid-favorite-btn">
+                                    <i class="far fa-heart"></i>
+                                </button>
+                            </div>
+                            <div class="grid-badge">15 وحدة</div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-grid-item">
+                        <div class="gallery-grid-image-wrapper">
+                            <img src="img/122/الفوتو/IMG_3166.jpg" alt="Project" class="gallery-grid-image">
+                            <div class="grid-image-overlay">
+                                <div class="grid-project-name">مشروع 185</div>
+                                <button class="grid-favorite-btn">
+                                    <i class="far fa-heart"></i>
+                                </button>
+                            </div>
+                            <div class="grid-badge">12 وحدة</div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-grid-item">
+                        <div class="gallery-grid-image-wrapper">
+                            <img src="img/158/فوتو/IMG_3187.jpg" alt="Project" class="gallery-grid-image">
+                            <div class="grid-image-overlay">
+                                <div class="grid-project-name">مشروع 190</div>
+                                <button class="grid-favorite-btn">
+                                    <i class="far fa-heart"></i>
+                                </button>
+                            </div>
+                            <div class="grid-badge">10 وحدة</div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-grid-item">
+                        <div class="gallery-grid-image-wrapper">
+                            <img src="img/174/78b702d6-d7aa-4de8-a2e5-fa15fc5f3d82.jpg" alt="Project" class="gallery-grid-image">
+                            <div class="grid-image-overlay">
+                                <div class="grid-project-name">مشروع 195</div>
+                                <button class="grid-favorite-btn">
+                                    <i class="far fa-heart"></i>
+                                </button>
+                            </div>
+                            <div class="grid-badge">18 وحدة</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Book Tour Section -->
+    <section class="book-tour-section">
+        <div class="book-tour-container">
+            <!-- Top Badge -->
+            <div class="tour-badge">
+                <i class="fas fa-camera"></i>
+                <span>أعجبك ما رأيت؟</span>
+            </div>
+
+            <!-- Main Heading -->
+            <h2 class="tour-main-title">
+                <span class="tour-title-white">احجز</span>
+                <span class="tour-title-gold">جولتك الآن!</span>
+            </h2>
+
+            <!-- Description -->
+            <p class="tour-description">
+                تواصل معنا لحجز جولة في مشاريعنا ومشاهدة الوحدات على الطبيعة
+            </p>
+
+            <!-- Action Buttons -->
+            <div class="tour-buttons">
+                <a href="https://wa.me/966509509022" class="tour-btn tour-btn-whatsapp">
+                    <i class="fab fa-whatsapp"></i>
+                    <span>واتساب</span>
+                </a>
+                <a href="tel:0509509022" class="tour-btn tour-btn-call">
+                    <i class="fas fa-phone"></i>
+                    <span>اتصل الآن</span>
+                </a>
+            </div>
+
+            <!-- Free Tour Link -->
+            <a href="#" class="free-tour-link">
+                <span>احجز جولة مجانية</span>
+                <i class="fas fa-arrow-left"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="particles-bg" id="particlesBg"></div>
+        
+        <!-- Top CTA Section -->
+        <div class="footer-top-cta">
+            <div class="footer-cta-container">
+                <div class="footer-cta-content">
+                    <h3 class="footer-cta-title">جاهز لامتلاك منزل أحلامك؟</h3>
+                    <p class="footer-cta-text">تواصل معنا اليوم واحصل على استشارة مجانية من خبرائنا العقاريين</p>
+                </div>
+                <a href="tel:0509509022" class="footer-phone-btn">
+                    <i class="fas fa-phone"></i>
+                    <span>0509509022</span>
+                </a>
+            </div>
+        </div>
+
+        <!-- Feature Blocks -->
+        <div class="footer-features">
+            <div class="footer-feature-card">
+                <div class="feature-icon-wrapper">
+                    <i class="fas fa-clock"></i>
+                </div>
+                <div class="feature-content">
+                    <h4>15+ سنة خبرة</h4>
+                    <p>في التطوير العقاري</p>
+                </div>
+            </div>
+            <div class="footer-feature-card">
+                <div class="feature-icon-wrapper">
+                    <i class="fas fa-key"></i>
+                </div>
+                <div class="feature-content">
+                    <h4>إفراغ فوري</h4>
+                    <p>تملك وحدتك اليوم</p>
+                </div>
+            </div>
+            <div class="footer-feature-card">
+                <div class="feature-icon-wrapper">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <div class="feature-content">
+                    <h4>ضمان 20 سنة</h4>
+                    <p>على جميع مشاريعنا</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Footer Content -->
+        <div class="footer-main">
+            <div class="footer-container">
+                <!-- Company Info & Social -->
+                <div class="footer-column footer-company">
+                    <div class="footer-logo">
+                        <div class="footer-logo-text">GAZALI</div>
+                        <div class="footer-logo-subtitle">شركة الغزالي العقارية</div>
+                    </div>
+                    <p class="footer-description">
+                        شركة الغزالي للتطوير العقاري - رائدة في مجال التطوير العقاري بجدة منذ أكثر من 15 عاماً. نقدم مشاريع سكنية فاخرة بأعلى معايير الجودة.
+                    </p>
+                    <div class="footer-registration">
+                        <i class="fas fa-file-alt"></i>
+                        <span>سجل تجاري: <strong>4030399379</strong></span>
+                    </div>
+                    <div class="footer-social">
+                        <a href="#" class="social-link" aria-label="TikTok">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <i class="fab fa-x-twitter"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="YouTube">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="footer-column footer-contact">
+                    <h4 class="footer-column-title">تواصل معنا</h4>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>جدة 23623، حي المحمدية 3591، JEMB87648764</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div class="phone-numbers">
+                            <a href="tel:0509509022">0509509022</a>
+                            <a href="tel:0540005534">0540005534</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-whatsapp"></i>
+                        <a href="https://wa.me/966509509022">واتساب: 0509509022</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:info@algzali.com">info@algzali.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-comment-dots"></i>
+                        <a href="tel:0540005534">للاقتراحات: 0540005534</a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-column footer-links">
+                    <h4 class="footer-column-title">روابط سريعة</h4>
+                    <ul class="footer-links-list">
+                        <li><a href="projects.html">المشاريع</a></li>
+                        <li><a href="sold-projects.html">المشاريع المباعة</a></li>
+                        <li><a href="under-construction.html">مشاريع تحت التنفيذ</a></li>
+                        <li><a href="gallery.html">معرض الصور والفيديوهات</a></li>
+                        <li><a href="#">حاسبة التمويل</a></li>
+                        <li><a href="#">المدونة</a></li>
+                    </ul>
+                </div>
+
+                <!-- Districts -->
+                <div class="footer-column footer-districts">
+                    <h4 class="footer-column-title">الأحياء</h4>
+                    <ul class="footer-links-list">
+                        <li><a href="#">حي الريان</a></li>
+                        <li><a href="#">حي الصفا</a></li>
+                        <li><a href="#">حي السندس</a></li>
+                        <li><a href="#">حي الزهراء</a></li>
+                        <li><a href="#">حي النعيم</a></li>
+                        <li><a href="#">حي السلامة</a></li>
+                        <li><a href="#">سنتر البوادي</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Newsletter Section -->
+        <div class="footer-newsletter">
+            <div class="footer-container">
+                <div class="newsletter-content">
+                    <h4 class="newsletter-title">اشترك في النشرة البريدية</h4>
+                    <p class="newsletter-text">احصل على آخر العروض والأخبار مباشرة في بريدك</p>
+                </div>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="أدخل بريدك الإلكتروني" class="newsletter-input" required>
+                    <button type="submit" class="newsletter-btn">
+                        <span>اشترك</span>
+                        <i class="fas fa-arrow-left"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Bottom Bar -->
+        <div class="footer-bottom">
+            <div class="footer-container">
+                <div class="footer-bottom-links">
+                    <a href="#">من نحن</a>
+                    <a href="#">تواصل معنا</a>
+                    <a href="districts.html">الأحياء</a>
+                </div>
+                <div class="footer-copyright">
+                    © 2025 شركة الغزالي للتطوير العقاري. جميع الحقوق محفوظة.
+                </div>
+            </div>
+        </div>
+
+        <!-- Back to Top Button -->
+        <button class="back-to-top" id="backToTop" aria-label="Back to top">
+            <i class="fas fa-arrow-up"></i>
+        </button>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="gallery.js"></script>
+</body>
+</html>

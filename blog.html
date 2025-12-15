@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <title>مدونة الغزالي العقارية - شركة الغزالي العقارية</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="blog.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="top-bar-content">
+            <div class="social-icons">
+                <a href="#" class="social-icon"><i class="fab fa-tiktok"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-x-twitter"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+            </div>
+            <div class="contact-info">
+                <a href="https://wa.me/966540005534" class="contact-item">
+                    <i class="fab fa-whatsapp"></i>
+                    <span>0540005534</span>
+                </a>
+                <a href="tel:0509509022" class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <span>0509509022</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Navigation Bar - Sticky -->
+    <nav class="main-navbar sticky-navbar">
+        <div class="navbar-content">
+            <div class="navbar-left">
+                <button class="btn-book-now">احجز الآن</button>
+                <a href="tel:0509509022" class="phone-link">
+                    <i class="fas fa-phone"></i>
+                    <span>0509509022</span>
+                </a>
+                <a href="https://wa.me/966509509022" class="btn-whatsapp">
+                    <i class="fab fa-whatsapp"></i>
+                    <span>واتساب</span>
+                </a>
+            </div>
+            
+            <div class="navbar-center">
+                <ul class="nav-links">
+                    <li><a href="index.html" class="nav-link">الرئيسية</a></li>
+                    <li><a href="projects.html" class="nav-link">المشاريع</a></li>
+                    <li><a href="sold-projects.html" class="nav-link">المباعة</a></li>
+                    <li><a href="under-construction.html" class="nav-link">تحت التنفيذ</a></li>
+                    <li><a href="districts.html" class="nav-link">الأحياء</a></li>
+                    <li><a href="gallery.html" class="nav-link">المعرض</a></li>
+                    <li><a href="calculator.html" class="nav-link">حاسبة التمويل</a></li>
+                    <li><a href="blog.html" class="nav-link active">المدونة</a></li>
+                    <li><a href="about.html" class="nav-link">من نحن</a></li>
+                    <li><a href="contact.html" class="nav-link">تواصل معنا</a></li>
+                </ul>
+            </div>
+
+            <div class="navbar-right">
+                <div class="logo">
+                    <img src="img/logooo.png" alt="شركة الغزالي العقارية" class="logo-image">
+                </div>
+                <button class="burger-menu" id="burgerMenu" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-overlay" id="mobileMenuOverlay"></div>
+        <div class="mobile-menu-content">
+            <div class="mobile-menu-header">
+                <img src="img/logooo.png" alt="شركة الغزالي العقارية" class="mobile-logo">
+                <button class="mobile-menu-close" id="mobileMenuClose" aria-label="Close">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <ul class="mobile-nav-links">
+                <li><a href="index.html" class="mobile-nav-link">الرئيسية</a></li>
+                <li><a href="projects.html" class="mobile-nav-link">المشاريع</a></li>
+                <li><a href="sold-projects.html" class="mobile-nav-link">المباعة</a></li>
+                <li><a href="under-construction.html" class="mobile-nav-link">تحت التنفيذ</a></li>
+                <li><a href="districts.html" class="mobile-nav-link">الأحياء</a></li>
+                <li><a href="gallery.html" class="mobile-nav-link">المعرض</a></li>
+                <li><a href="calculator.html" class="mobile-nav-link">حاسبة التمويل</a></li>
+                <li><a href="blog.html" class="mobile-nav-link active">المدونة</a></li>
+                <li><a href="about.html" class="mobile-nav-link">من نحن</a></li>
+                <li><a href="contact.html" class="mobile-nav-link">تواصل معنا</a></li>
+            </ul>
+            <div class="mobile-menu-actions">
+                <a href="tel:0509509022" class="mobile-phone-btn">
+                    <i class="fas fa-phone"></i>
+                    <span>0509509022</span>
+                </a>
+                <a href="https://wa.me/966509509022" class="mobile-whatsapp-btn">
+                    <i class="fab fa-whatsapp"></i>
+                    <span>واتساب</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Blog Hero Section -->
+    <section class="blog-hero-section">
+        <div class="blog-hero-overlay"></div>
+        <div class="blog-hero-container">
+            <!-- Breadcrumb -->
+            <nav class="blog-breadcrumb">
+                <a href="index.html" class="breadcrumb-link">الرئيسية</a>
+                <span class="breadcrumb-separator">></span>
+                <span class="breadcrumb-current">المدونة</span>
+            </nav>
+
+            <!-- Main Title -->
+            <h1 class="blog-main-title">
+                <span class="blog-title-white">مدونة</span>
+                <span class="blog-title-gold">الغزالي العقارية</span>
+            </h1>
+
+            <!-- Description -->
+            <p class="blog-description">
+                نصائح الخبراء، أخبار السوق العقاري، ودليلك الشامل لاتخاذ قرارات استثمارية ذكية
+            </p>
+
+            <!-- Search Bar -->
+            <div class="blog-search-wrapper">
+                <div class="blog-search-bar">
+                    <i class="fas fa-search search-icon"></i>
+                    <input type="text" class="blog-search-input" placeholder="ابحث في المقالات...." id="blogSearchInput">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Articles Section -->
+    <section class="featured-articles-section">
+        <div class="container">
+            <div class="featured-articles-header">
+                <h2 class="featured-articles-title">
+                    <i class="fas fa-arrow-up"></i>
+                    مقالات مميزة
+                </h2>
+            </div>
+            <div class="featured-articles-grid">
+                <!-- Featured Article 1 -->
+                <article class="featured-article-card">
+                    <div class="featured-article-image">
+                        <img src="img/110/الفوتو/IMG_3134.jpg" alt="أفضل أحياء جدة">
+                        <div class="article-image-overlay">أحياء جدة</div>
+                    </div>
+                    <div class="featured-article-content">
+                        <h3 class="featured-article-title">أفضل أحياء جدة للسكن العائلي في 2024</h3>
+                        <p class="featured-article-excerpt">تحليل شامل لأفضل الأحياء السكنية في جدة من حيث الخدمات، الأمان، القرب من المدارس والمستشفيات، ومستوى الأسعار.</p>
+                        <div class="featured-article-meta">
+                            <span class="article-date">
+                                <i class="far fa-calendar"></i>
+                                ٢٠ نوفمبر ٢٠٢٤
+                            </span>
+                            <span class="article-read-time">
+                                <i class="far fa-clock"></i>
+                                10 دقائق
+                            </span>
+                        </div>
+                        <a href="#" class="featured-article-link">
+                            اقرأ المزيد ←
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Featured Article 2 -->
+                <article class="featured-article-card">
+                    <div class="featured-article-image">
+                        <img src="img/122/الفوتو/IMG_3166.jpg" alt="دليل شراء شقة">
+                        <div class="article-image-overlay">نصائح الشراء</div>
+                    </div>
+                    <div class="featured-article-content">
+                        <h3 class="featured-article-title">دليلك الشامل لشراء شقة في جدة 2024</h3>
+                        <p class="featured-article-excerpt">كل ما تحتاج معرفته قبل شراء شقتك الأولى في جدة. نصائح الخبراء الأحياء الأفضل، وكيفية اختيار العقار المناسب لميزانيتك.</p>
+                        <div class="featured-article-meta">
+                            <span class="article-date">
+                                <i class="far fa-calendar"></i>
+                                ١ ديسمبر ٢٠٢٤
+                            </span>
+                            <span class="article-read-time">
+                                <i class="far fa-clock"></i>
+                                8 دقائق
+                            </span>
+                        </div>
+                        <a href="#" class="featured-article-link">
+                            اقرأ المزيد ←
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Content Section -->
+    <section class="blog-content-section">
+        <div class="container">
+            <div class="blog-content-wrapper">
+                <!-- Main Content -->
+                <div class="blog-main-content">
+                    <div class="blog-articles-grid">
+                        <!-- Article 1 -->
+                        <article class="blog-article-card">
+                            <div class="blog-article-image">
+                                <img src="img/122/الفوتو/IMG_3166.jpg" alt="دليل شراء شقة">
+                                <div class="article-category-badge">نصائح الشراء</div>
+                            </div>
+                            <div class="blog-article-content">
+                                <h3 class="blog-article-title">دليلك الشامل لشراء شقة في جدة 2024</h3>
+                                <p class="blog-article-excerpt">كل ما تحتاج معرفته قبل شراء شقتك الأولى في جدة نصائح الخبراء، الأحياء الأفضل وكيفية اختيار العقار المناسب لميزانيتك.</p>
+                                <div class="blog-article-meta">
+                                    <span class="article-date">
+                                        <i class="far fa-calendar"></i>
+                                        1 ديسمبر ٢٠٢٤
+                                    </span>
+                                    <span class="article-read-time">
+                                        <i class="far fa-clock"></i>
+                                        8 دقائق
+                                    </span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Article 2 -->
+                        <article class="blog-article-card">
+                            <div class="blog-article-image">
+                                <img src="img/158/فوتو/IMG_3187.jpg" alt="الإفراغ الفوري">
+                                <div class="article-category-badge">معلومات عقارية</div>
+                            </div>
+                            <div class="blog-article-content">
+                                <h3 class="blog-article-title">مميزات الإفراغ الفوري وأهميته للمشتري</h3>
+                                <p class="blog-article-excerpt">تعرف على مفهوم الإفراغ الفوري وكيف يوفر عليك الوقت والجهد. لماذا يفضل المشترون الأذكياء العقارات الجاهزة للتسليم ؟</p>
+                                <div class="blog-article-meta">
+                                    <span class="article-date">
+                                        <i class="far fa-calendar"></i>
+                                        ٢٥ نوفمبر ٢٠٢٤
+                                    </span>
+                                    <span class="article-read-time">
+                                        <i class="far fa-clock"></i>
+                                        5 دقائق
+                                    </span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Article 3 -->
+                        <article class="blog-article-card">
+                            <div class="blog-article-image">
+                                <img src="img/110/الفوتو/IMG_3134.jpg" alt="أفضل أحياء جدة">
+                                <div class="article-category-badge">أحياء جدة</div>
+                            </div>
+                            <div class="blog-article-content">
+                                <h3 class="blog-article-title">أفضل أحياء جدة للسكن العائلي في 2024</h3>
+                                <p class="blog-article-excerpt">تحليل شامل لأفضل الأحياء السكنية في جدة من حيث الخدمات الأمان، القرب من المدارس والمستشفيات، ومستوى الأسعار.</p>
+                                <div class="blog-article-meta">
+                                    <span class="article-date">
+                                        <i class="far fa-calendar"></i>
+                                        ٢٠ نوفمبر ٢٠٢٤
+                                    </span>
+                                    <span class="article-read-time">
+                                        <i class="far fa-clock"></i>
+                                        10 دقائق
+                                    </span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Article 4 -->
+                        <article class="blog-article-card">
+                            <div class="blog-article-image">
+                                <img src="img/158/فوتو/IMG_3187.jpg" alt="التمويل العقاري">
+                                <div class="article-category-badge">التمويل العقاري</div>
+                            </div>
+                            <div class="blog-article-content">
+                                <h3 class="blog-article-title">كيف تحسب قسطك الشهري ؟ دليل التمويل العقاري</h3>
+                                <p class="blog-article-excerpt">شرح مبسط لآلية التمويل العقاري في السعودية. كيف تحسب القسط الشهري ؟ ما هي نسبة الاستقطاع المسموحة ؟ وما هي أفضل البنوك؟</p>
+                                <div class="blog-article-meta">
+                                    <span class="article-date">
+                                        <i class="far fa-calendar"></i>
+                                        ١٥ نوفمبر ٢٠٢٤
+                                    </span>
+                                    <span class="article-read-time">
+                                        <i class="far fa-clock"></i>
+                                        7 دقائق
+                                    </span>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Sidebar -->
+                <aside class="blog-sidebar">
+                    <!-- Categories -->
+                    <div class="blog-sidebar-widget">
+                        <h3 class="sidebar-widget-title">التصنيفات</h3>
+                        <ul class="blog-categories-list">
+                            <li class="blog-category-item">
+                                <i class="fas fa-file-alt"></i>
+                                <span>جميع المقالات</span>
+                                <span class="category-count">6</span>
+                            </li>
+                            <li class="blog-category-item">
+                                <i class="fas fa-home"></i>
+                                <span>نصائح الشراء</span>
+                                <span class="category-count">1</span>
+                            </li>
+                            <li class="blog-category-item">
+                                <i class="fas fa-building"></i>
+                                <span>معلومات عقارية</span>
+                                <span class="category-count">1</span>
+                            </li>
+                            <li class="blog-category-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>أحياء جدة</span>
+                                <span class="category-count">1</span>
+                            </li>
+                            <li class="blog-category-item">
+                                <i class="fas fa-money-bill-wave"></i>
+                                <span>التمويل العقاري</span>
+                                <span class="category-count">2</span>
+                            </li>
+                            <li class="blog-category-item">
+                                <i class="fas fa-shield-alt"></i>
+                                <span>ضمانات</span>
+                                <span class="category-count">1</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- CTA Box -->
+                    <div class="blog-sidebar-cta">
+                        <h3 class="sidebar-cta-title">هل تبحث عن شقة ؟</h3>
+                        <p class="sidebar-cta-text">تصفح مشاريعنا واحصل على استشارة مجانية</p>
+                        <a href="projects.html" class="sidebar-cta-btn">تصفح المشاريع</a>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="blog-newsletter-section">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2 class="newsletter-title">ابق على اطلاع بآخر الأخبار العقارية</h2>
+                <p class="newsletter-subtitle">احصل على نصائح الخبراء وأحدث العروض مباشرة في بريدك الإلكتروني</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="بريدك الإلكتروني" class="newsletter-input" required>
+                    <button type="submit" class="newsletter-submit-btn">اشترك الآن</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="particles-bg" id="particlesBg"></div>
+        
+        <!-- Top CTA Section -->
+        <div class="footer-top-cta">
+            <div class="footer-cta-container">
+                <div class="footer-cta-content">
+                    <h3 class="footer-cta-title">جاهز لامتلاك منزل أحلامك؟</h3>
+                    <p class="footer-cta-text">تواصل معنا اليوم واحصل على استشارة مجانية من خبرائنا العقاريين</p>
+                </div>
+                <a href="tel:0509509022" class="footer-phone-btn">
+                    <i class="fas fa-phone"></i>
+                    <span>0509509022</span>
+                </a>
+            </div>
+        </div>
+
+        <!-- Feature Blocks -->
+        <div class="footer-features">
+            <div class="footer-feature-card">
+                <div class="feature-icon-wrapper">
+                    <i class="fas fa-clock"></i>
+                </div>
+                <div class="feature-content">
+                    <h4>15+ سنة خبرة</h4>
+                    <p>في التطوير العقاري</p>
+                </div>
+            </div>
+            <div class="footer-feature-card">
+                <div class="feature-icon-wrapper">
+                    <i class="fas fa-key"></i>
+                </div>
+                <div class="feature-content">
+                    <h4>إفراغ فوري</h4>
+                    <p>تملك وحدتك اليوم</p>
+                </div>
+            </div>
+            <div class="footer-feature-card">
+                <div class="feature-icon-wrapper">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <div class="feature-content">
+                    <h4>ضمان 20 سنة</h4>
+                    <p>على جميع مشاريعنا</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Footer Content -->
+        <div class="footer-main">
+            <div class="footer-container">
+                <!-- Company Info & Social -->
+                <div class="footer-column footer-company">
+                    <div class="footer-logo">
+                        <div class="footer-logo-text">GAZALI</div>
+                        <div class="footer-logo-subtitle">شركة الغزالي العقارية</div>
+                    </div>
+                    <p class="footer-description">
+                        شركة الغزالي للتطوير العقاري - رائدة في مجال التطوير العقاري بجدة منذ أكثر من 15 عاماً. نقدم مشاريع سكنية فاخرة بأعلى معايير الجودة.
+                    </p>
+                    <div class="footer-registration">
+                        <i class="fas fa-file-alt"></i>
+                        <span>سجل تجاري: <strong>4030399379</strong></span>
+                    </div>
+                    <div class="footer-social">
+                        <a href="#" class="social-link" aria-label="TikTok">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <i class="fab fa-x-twitter"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="YouTube">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="footer-column footer-contact">
+                    <h4 class="footer-column-title">تواصل معنا</h4>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>جدة 23623، حي المحمدية 3591، JEMB87648764</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div class="phone-numbers">
+                            <a href="tel:0509509022">0509509022</a>
+                            <a href="tel:0540005534">0540005534</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-whatsapp"></i>
+                        <a href="https://wa.me/966509509022">واتساب: 0509509022</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:info@algzali.com">info@algzali.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-comment-dots"></i>
+                        <a href="tel:0540005534">للاقتراحات: 0540005534</a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-column footer-links">
+                    <h4 class="footer-column-title">روابط سريعة</h4>
+                    <ul class="footer-links-list">
+                        <li><a href="projects.html">المشاريع</a></li>
+                        <li><a href="sold-projects.html">المشاريع المباعة</a></li>
+                        <li><a href="under-construction.html">مشاريع تحت التنفيذ</a></li>
+                        <li><a href="gallery.html">معرض الصور والفيديوهات</a></li>
+                        <li><a href="calculator.html">حاسبة التمويل</a></li>
+                        <li><a href="blog.html">المدونة</a></li>
+                    </ul>
+                </div>
+
+                <!-- Districts -->
+                <div class="footer-column footer-districts">
+                    <h4 class="footer-column-title">الأحياء</h4>
+                    <ul class="footer-links-list">
+                        <li><a href="#">حي الريان</a></li>
+                        <li><a href="#">حي الصفا</a></li>
+                        <li><a href="#">حي السندس</a></li>
+                        <li><a href="#">حي الزهراء</a></li>
+                        <li><a href="#">حي النعيم</a></li>
+                        <li><a href="#">حي السلامة</a></li>
+                        <li><a href="#">سنتر البوادي</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Newsletter Section -->
+        <div class="footer-newsletter">
+            <div class="footer-container">
+                <div class="newsletter-content">
+                    <h4 class="newsletter-title">اشترك في النشرة البريدية</h4>
+                    <p class="newsletter-text">احصل على آخر العروض والأخبار مباشرة في بريدك</p>
+                </div>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="أدخل بريدك الإلكتروني" class="newsletter-input" required>
+                    <button type="submit" class="newsletter-btn">
+                        <span>اشترك</span>
+                        <i class="fas fa-arrow-left"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Bottom Bar -->
+        <div class="footer-bottom">
+            <div class="footer-container">
+                <div class="footer-bottom-links">
+                    <a href="about.html">من نحن</a>
+                    <a href="contact.html">تواصل معنا</a>
+                    <a href="districts.html">الأحياء</a>
+                </div>
+                <div class="footer-copyright">
+                    © 2025 شركة الغزالي للتطوير العقاري. جميع الحقوق محفوظة.
+                </div>
+            </div>
+        </div>
+
+        <!-- Back to Top Button -->
+        <button class="back-to-top" id="backToTop" aria-label="Back to top">
+            <i class="fas fa-arrow-up"></i>
+        </button>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="blog.js"></script>
+</body>
+</html>

@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <title>حاسبة التمويل العقاري - شركة الغزالي العقارية</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="calculator.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="top-bar-content">
+            <div class="social-icons">
+                <a href="#" class="social-icon"><i class="fab fa-tiktok"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-x-twitter"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+            </div>
+            <div class="contact-info">
+                <a href="https://wa.me/966540005534" class="contact-item">
+                    <i class="fab fa-whatsapp"></i>
+                    <span>0540005534</span>
+                </a>
+                <a href="tel:0509509022" class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <span>0509509022</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Navigation Bar - Sticky -->
+    <nav class="main-navbar sticky-navbar">
+        <div class="navbar-content">
+            <div class="navbar-left">
+                <button class="btn-book-now">احجز الآن</button>
+                <a href="tel:0509509022" class="phone-link">
+                    <i class="fas fa-phone"></i>
+                    <span>0509509022</span>
+                </a>
+                <a href="https://wa.me/966509509022" class="btn-whatsapp">
+                    <i class="fab fa-whatsapp"></i>
+                    <span>واتساب</span>
+                </a>
+            </div>
+            
+            <div class="navbar-center">
+                <ul class="nav-links">
+                    <li><a href="index.html" class="nav-link">الرئيسية</a></li>
+                    <li><a href="projects.html" class="nav-link">المشاريع</a></li>
+                    <li><a href="sold-projects.html" class="nav-link">المباعة</a></li>
+                    <li><a href="under-construction.html" class="nav-link">تحت التنفيذ</a></li>
+                    <li><a href="districts.html" class="nav-link">الأحياء</a></li>
+                    <li><a href="gallery.html" class="nav-link">المعرض</a></li>
+                    <li><a href="calculator.html" class="nav-link active">حاسبة التمويل</a></li>
+                    <li><a href="blog.html" class="nav-link">المدونة</a></li>
+                    <li><a href="about.html" class="nav-link">من نحن</a></li>
+                    <li><a href="contact.html" class="nav-link">تواصل معنا</a></li>
+                </ul>
+            </div>
+
+            <div class="navbar-right">
+                <div class="logo">
+                    <img src="img/logooo.png" alt="شركة الغزالي العقارية" class="logo-image">
+                </div>
+                <button class="burger-menu" id="burgerMenu" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-overlay" id="mobileMenuOverlay"></div>
+        <div class="mobile-menu-content">
+            <div class="mobile-menu-header">
+                <img src="img/logooo.png" alt="شركة الغزالي العقارية" class="mobile-logo">
+                <button class="mobile-menu-close" id="mobileMenuClose" aria-label="Close">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <ul class="mobile-nav-links">
+                <li><a href="index.html" class="mobile-nav-link">الرئيسية</a></li>
+                <li><a href="projects.html" class="mobile-nav-link">المشاريع</a></li>
+                <li><a href="sold-projects.html" class="mobile-nav-link">المباعة</a></li>
+                <li><a href="under-construction.html" class="mobile-nav-link">تحت التنفيذ</a></li>
+                <li><a href="districts.html" class="mobile-nav-link">الأحياء</a></li>
+                <li><a href="gallery.html" class="mobile-nav-link">المعرض</a></li>
+                <li><a href="calculator.html" class="mobile-nav-link active">حاسبة التمويل</a></li>
+                <li><a href="blog.html" class="mobile-nav-link">المدونة</a></li>
+                <li><a href="about.html" class="mobile-nav-link">من نحن</a></li>
+                <li><a href="contact.html" class="mobile-nav-link">تواصل معنا</a></li>
+            </ul>
+            <div class="mobile-menu-actions">
+                <a href="tel:0509509022" class="mobile-phone-btn">
+                    <i class="fas fa-phone"></i>
+                    <span>0509509022</span>
+                </a>
+                <a href="https://wa.me/966509509022" class="mobile-whatsapp-btn">
+                    <i class="fab fa-whatsapp"></i>
+                    <span>واتساب</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Calculator Hero Section -->
+    <section class="calculator-hero">
+        <div class="calculator-hero-bg">
+            <div class="calculator-overlay"></div>
+            <div class="calculator-vignette"></div>
+            <div class="golden-particles-calc"></div>
+            <div class="decorative-circles-calc">
+                <div class="circle-calc circle-1"></div>
+                <div class="circle-calc circle-2"></div>
+                <div class="circle-calc circle-3"></div>
+            </div>
+            <div class="golden-lines-calc">
+                <div class="golden-line-calc line-1"></div>
+                <div class="golden-line-calc line-2"></div>
+            </div>
+            <div class="house-watermark">
+                <i class="fas fa-home"></i>
+            </div>
+        </div>
+
+        <div class="calculator-hero-container">
+            <!-- Top Button -->
+            <div class="calculator-badge">
+                <i class="fas fa-calculator"></i>
+                <i class="fas fa-coins"></i>
+                <span>احسب تمويلك بسهولة</span>
+                <i class="fas fa-arrow-left"></i>
+                <div class="badge-pulse-ring-calc"></div>
+                <div class="badge-wave-calc"></div>
+                <div class="badge-shadow-calc"></div>
+            </div>
+
+            <!-- Main Title -->
+            <h1 class="calculator-main-title">
+                <span class="calc-title-white">حاسبة</span>
+                <span class="calc-title-gold">التمويل العقاري</span>
+            </h1>
+
+            <!-- Description -->
+            <p class="calculator-description">
+                <span class="desc-line-1">احسب القسط الشهري المتوقع لتمويلك العقاري بناءً على</span>
+                <span class="desc-line-2">قيمة العقار ونسبة الدفعة الأولى ومدة التمويل</span>
+            </p>
+
+            <!-- Quick Info Icons -->
+            <div class="quick-info-icons">
+                <div class="info-icon-item">
+                    <i class="fas fa-money-bill-wave"></i>
+                    <span>قيمة العقار</span>
+                </div>
+                <div class="info-icon-item">
+                    <i class="fas fa-chart-pie"></i>
+                    <span>نسبة الدفعة</span>
+                </div>
+                <div class="info-icon-item">
+                    <i class="fas fa-clock"></i>
+                    <span>مدة التمويل</span>
+                </div>
+            </div>
+
+            <!-- Quick Features -->
+            <div class="quick-features">
+                <div class="quick-feature-card">
+                    <i class="fas fa-bolt"></i>
+                    <span>حساب فوري</span>
+                </div>
+                <div class="quick-feature-card">
+                    <i class="fas fa-bullseye"></i>
+                    <span>دقة عالية</span>
+                </div>
+                <div class="quick-feature-card">
+                    <i class="fas fa-lock"></i>
+                    <span>آمن تماماً</span>
+                </div>
+            </div>
+
+            <!-- Steps Indicator -->
+            <div class="steps-indicator">
+                <div class="step-item">
+                    <div class="step-number">1</div>
+                    <i class="fas fa-edit"></i>
+                    <span>أدخل البيانات</span>
+                </div>
+                <div class="step-arrow">
+                    <i class="fas fa-arrow-left"></i>
+                </div>
+                <div class="step-item">
+                    <div class="step-number">2</div>
+                    <i class="fas fa-calculator"></i>
+                    <span>احسب</span>
+                </div>
+                <div class="step-arrow">
+                    <i class="fas fa-arrow-left"></i>
+                </div>
+                <div class="step-item">
+                    <div class="step-number">3</div>
+                    <i class="fas fa-check-circle"></i>
+                    <span>احصل على النتيجة</span>
+                </div>
+            </div>
+
+            <!-- Statistics -->
+            <div class="calculator-stats">
+                <div class="stat-item">
+                    <div class="stat-number">+5000</div>
+                    <div class="stat-label">مستخدم</div>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <div class="stat-number">98%</div>
+                    <div class="stat-label">دقة</div>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <div class="stat-number">30</div>
+                    <div class="stat-label">ثانية</div>
+                </div>
+            </div>
+
+            <!-- Trust Bar -->
+            <div class="trust-bar">
+                <div class="trust-item">
+                    <i class="fas fa-check-circle"></i>
+                    <span>معتمد من البنوك</span>
+                </div>
+                <div class="trust-item">
+                    <i class="fas fa-check-circle"></i>
+                    <span>محمي بالكامل</span>
+                </div>
+                <div class="trust-item">
+                    <i class="fas fa-check-circle"></i>
+                    <span>بدون رسوم</span>
+                </div>
+            </div>
+
+            <!-- Time Indicator -->
+            <div class="time-indicator">
+                <i class="fas fa-stopwatch"></i>
+                <span>احصل على النتيجة في أقل من 30 ثانية</span>
+            </div>
+
+            <!-- Users Counter -->
+            <div class="users-counter">
+                <i class="fas fa-users"></i>
+                <span>انضم إلى +5000 مستخدم راضٍ</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Calculator Form Section -->
+    <section class="calculator-form-section">
+        <div class="container">
+            <!-- Loan Data Section -->
+            <div class="loan-data-section">
+                <div class="section-header">
+                    <i class="fas fa-calculator"></i>
+                    <h2 class="section-title">بيانات التمويل</h2>
+                </div>
+
+                <!-- Property Value -->
+                <div class="input-group">
+                    <div class="input-label-row">
+                        <label class="input-label">قيمة العقار</label>
+                        <span class="input-value" id="propertyValueDisplay">800,000 ريال</span>
+                    </div>
+                    <div class="slider-wrapper">
+                        <input type="range" id="propertyValue" min="300000" max="3000000" value="800000" step="10000" class="slider">
+                        <div class="slider-labels">
+                            <span>300,000</span>
+                            <span>3,000,000</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Down Payment Percentage -->
+                <div class="input-group">
+                    <div class="input-label-row">
+                        <label class="input-label">نسبة الدفعة الأولى</label>
+                        <span class="input-value" id="downPaymentPercentDisplay">20%</span>
+                    </div>
+                    <div class="slider-wrapper">
+                        <input type="range" id="downPaymentPercent" min="10" max="50" value="20" step="1" class="slider">
+                        <div class="slider-labels">
+                            <span>10%</span>
+                            <span>50%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Calculated Down Payment -->
+                <div class="input-group calculated-field">
+                    <div class="input-label-row">
+                        <label class="input-label">الدفعة الأولى</label>
+                        <span class="input-value calculated-value" id="downPaymentAmount">160,000 ريال</span>
+                    </div>
+                </div>
+
+                <!-- Loan Duration -->
+                <div class="input-group">
+                    <div class="input-label-row">
+                        <label class="input-label">مدة التمويل</label>
+                        <span class="input-value" id="loanDurationDisplay">20 سنة</span>
+                    </div>
+                    <div class="slider-wrapper">
+                        <input type="range" id="loanDuration" min="5" max="30" value="20" step="1" class="slider">
+                        <div class="slider-labels">
+                            <span>5 سنوات</span>
+                            <span>30 سنة</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Annual Profit Rate -->
+                <div class="input-group">
+                    <div class="input-label-row">
+                        <label class="input-label">معدل الربح السنوي</label>
+                        <span class="input-value" id="profitRateDisplay">5.5%</span>
+                    </div>
+                    <div class="slider-wrapper">
+                        <input type="range" id="profitRate" min="3" max="10" value="5.5" step="0.1" class="slider">
+                        <div class="slider-labels">
+                            <span>3%</span>
+                            <span>10%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bank Selection -->
+                <div class="bank-selection">
+                    <h3 class="bank-selection-title">اختر البنك للحصول على نسبة الربح</h3>
+                    <div class="banks-grid">
+                        <div class="bank-card" data-rate="4.99">
+                            <div class="bank-icon bank-icon-green">
+                                <i class="fas fa-building"></i>
+                            </div>
+                            <div class="bank-name">البنك الأهلي</div>
+                            <div class="bank-rate">4.99%</div>
+                        </div>
+                        <div class="bank-card" data-rate="5.25">
+                            <div class="bank-icon bank-icon-grey">
+                                <i class="fas fa-university"></i>
+                            </div>
+                            <div class="bank-name">بنك الراجحي</div>
+                            <div class="bank-rate">5.25%</div>
+                        </div>
+                        <div class="bank-card" data-rate="5.15">
+                            <div class="bank-icon bank-icon-blue">
+                                <i class="fas fa-building"></i>
+                            </div>
+                            <div class="bank-name">بنك الرياض</div>
+                            <div class="bank-rate">5.15%</div>
+                        </div>
+                        <div class="bank-card" data-rate="5.35">
+                            <div class="bank-icon bank-icon-red">
+                                <i class="fas fa-university"></i>
+                            </div>
+                            <div class="bank-name">البنك السعودي الفرنسي</div>
+                            <div class="bank-rate">5.35%</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Results Section -->
+            <div class="results-section">
+                <!-- Monthly Installment Card -->
+                <div class="monthly-installment-card">
+                    <h3 class="installment-title">القسط الشهري المتوقع</h3>
+                    <div class="installment-value">
+                        <span class="installment-number" id="monthlyInstallment">4,402</span>
+                        <span class="installment-unit">ريال / شهر</span>
+                    </div>
+                </div>
+
+                <!-- Results Grid -->
+                <div class="results-grid">
+                    <div class="result-card">
+                        <div class="result-icon result-icon-green">
+                            <i class="fas fa-calendar-alt"></i>
+                        </div>
+                        <div class="result-content">
+                            <div class="result-label">عدد الأقساط</div>
+                            <div class="result-value" id="totalInstallments">240</div>
+                            <div class="result-unit">قسط</div>
+                        </div>
+                    </div>
+
+                    <div class="result-card">
+                        <div class="result-icon result-icon-blue">
+                            <i class="fas fa-wallet"></i>
+                        </div>
+                        <div class="result-content">
+                            <div class="result-label">مبلغ التمويل</div>
+                            <div class="result-value" id="loanAmount">640,000</div>
+                            <div class="result-unit">ريال</div>
+                        </div>
+                    </div>
+
+                    <div class="result-card">
+                        <div class="result-icon result-icon-purple">
+                            <i class="fas fa-calculator"></i>
+                        </div>
+                        <div class="result-content">
+                            <div class="result-label">إجمالي المدفوعات</div>
+                            <div class="result-value" id="totalPayments">1,056,595</div>
+                            <div class="result-unit">ريال</div>
+                        </div>
+                    </div>
+
+                    <div class="result-card">
+                        <div class="result-icon result-icon-orange">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <div class="result-content">
+                            <div class="result-label">إجمالي الأرباح</div>
+                            <div class="result-value" id="totalProfit">416,595</div>
+                            <div class="result-unit">ريال</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Payment Distribution Section -->
+            <div class="payment-distribution-section">
+                <h3 class="distribution-title">توزيع المدفوعات</h3>
+                <div class="distribution-content">
+                    <div class="distribution-legend">
+                        <div class="legend-item">
+                            <div class="legend-dot legend-dot-blue"></div>
+                            <div class="legend-info">
+                                <div class="legend-label">أصل التمويل</div>
+                                <div class="legend-value" id="principalAmount">640,000 ريال</div>
+                            </div>
+                            <div class="legend-percentage" id="principalPercentage">60.6%</div>
+                        </div>
+                        <div class="legend-item">
+                            <div class="legend-dot legend-dot-gold"></div>
+                            <div class="legend-info">
+                                <div class="legend-label">الأرباح</div>
+                                <div class="legend-value" id="profitAmount">416,595 ريال</div>
+                            </div>
+                            <div class="legend-percentage" id="profitPercentage">39.4%</div>
+                        </div>
+                    </div>
+                    <div class="donut-chart-wrapper">
+                        <svg class="donut-chart" viewBox="0 0 200 200">
+                            <circle class="donut-ring" cx="100" cy="100" r="80" fill="none" stroke="#e5e7eb" stroke-width="30"/>
+                            <circle class="donut-segment donut-segment-blue" cx="100" cy="100" r="80" fill="none" stroke="#112b46" stroke-width="30" stroke-dasharray="0 502" stroke-dashoffset="0"/>
+                            <circle class="donut-segment donut-segment-gold" cx="100" cy="100" r="80" fill="none" stroke="#ff785e" stroke-width="30" stroke-dasharray="0 502" stroke-dashoffset="0"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Warning Section -->
+            <div class="warning-section">
+                <div class="warning-box">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <div class="warning-text">
+                        <strong>تنبيه:</strong> هذه الحاسبة تقدم تقديرات تقريبية فقط. الأرقام الفعلية قد تختلف بناءً على سياسات البنك والتقييم العقاري. يرجى التواصل مع البنك للحصول على عرض رسمي.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Help Section -->
+            <div class="calculator-help-section">
+                <h3 class="help-question">هل تحتاج مساعدة في التمويل؟</h3>
+                <p class="help-description">فريقنا جاهز لمساعدتك في الحصول على أفضل عروض التمويل العقاري</p>
+                <div class="help-buttons">
+                    <a href="https://wa.me/966509509022" class="help-btn help-btn-whatsapp">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>واتساب</span>
+                    </a>
+                    <a href="tel:0509509022" class="help-btn help-btn-call">
+                        <i class="fas fa-phone"></i>
+                        <span>اتصل بنا</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-choose-section">
+        <div class="container">
+            <!-- Badge -->
+            <div class="why-choose-badge">لماذا نحن</div>
+
+            <!-- Main Heading -->
+            <h2 class="why-choose-title">
+                <span class="why-title-blue">نساعدك في الحصول على</span>
+                <span class="why-title-gold">التمويل</span>
+            </h2>
+
+            <!-- Subheading -->
+            <p class="why-choose-subtitle">
+                نقدم لك الدعم الكامل في جميع مراحل التمويل العقاري
+            </p>
+
+            <!-- Features Cards -->
+            <div class="why-choose-cards">
+                <div class="why-card">
+                    <div class="why-icon-wrapper why-icon-blue">
+                        <i class="fas fa-check-circle"></i>
+                        <div class="icon-pulse"></div>
+                    </div>
+                    <h3 class="why-card-title">دعم كامل</h3>
+                    <p class="why-card-description">نساعدك في جميع الإجراءات</p>
+                    <div class="card-decorative-icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                </div>
+
+                <div class="why-card">
+                    <div class="why-icon-wrapper why-icon-green">
+                        <i class="fas fa-percent"></i>
+                        <div class="icon-pulse"></div>
+                    </div>
+                    <h3 class="why-card-title">أقل نسبة ربح</h3>
+                    <p class="why-card-description">أفضل العروض من البنوك</p>
+                    <div class="card-decorative-icon">
+                        <i class="fas fa-percent"></i>
+                    </div>
+                </div>
+
+                <div class="why-card">
+                    <div class="why-icon-wrapper why-icon-purple">
+                        <i class="fas fa-clock"></i>
+                        <div class="icon-pulse"></div>
+                    </div>
+                    <h3 class="why-card-title">موافقة سريعة</h3>
+                    <p class="why-card-description">خلال 48 ساعة فقط</p>
+                    <div class="card-decorative-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                </div>
+
+                <div class="why-card">
+                    <div class="why-icon-wrapper why-icon-orange">
+                        <i class="fas fa-shield-alt"></i>
+                        <div class="icon-pulse"></div>
+                    </div>
+                    <h3 class="why-card-title">تمويل آمن</h3>
+                    <p class="why-card-description">متوافق مع أحكام الشريعة الإسلامية</p>
+                    <div class="card-decorative-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="particles-bg" id="particlesBg"></div>
+        
+        <!-- Top CTA Section -->
+        <div class="footer-top-cta">
+            <div class="footer-cta-container">
+                <div class="footer-cta-content">
+                    <h3 class="footer-cta-title">جاهز لامتلاك منزل أحلامك؟</h3>
+                    <p class="footer-cta-text">تواصل معنا اليوم واحصل على استشارة مجانية من خبرائنا العقاريين</p>
+                </div>
+                <a href="tel:0509509022" class="footer-phone-btn">
+                    <i class="fas fa-phone"></i>
+                    <span>0509509022</span>
+                </a>
+            </div>
+        </div>
+
+        <!-- Feature Blocks -->
+        <div class="footer-features">
+            <div class="footer-feature-card">
+                <div class="feature-icon-wrapper">
+                    <i class="fas fa-clock"></i>
+                </div>
+                <div class="feature-content">
+                    <h4>15+ سنة خبرة</h4>
+                    <p>في التطوير العقاري</p>
+                </div>
+            </div>
+            <div class="footer-feature-card">
+                <div class="feature-icon-wrapper">
+                    <i class="fas fa-key"></i>
+                </div>
+                <div class="feature-content">
+                    <h4>إفراغ فوري</h4>
+                    <p>تملك وحدتك اليوم</p>
+                </div>
+            </div>
+            <div class="footer-feature-card">
+                <div class="feature-icon-wrapper">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <div class="feature-content">
+                    <h4>ضمان 20 سنة</h4>
+                    <p>على جميع مشاريعنا</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Footer Content -->
+        <div class="footer-main">
+            <div class="footer-container">
+                <!-- Company Info & Social -->
+                <div class="footer-column footer-company">
+                    <div class="footer-logo">
+                        <div class="footer-logo-text">GAZALI</div>
+                        <div class="footer-logo-subtitle">شركة الغزالي العقارية</div>
+                    </div>
+                    <p class="footer-description">
+                        شركة الغزالي للتطوير العقاري - رائدة في مجال التطوير العقاري بجدة منذ أكثر من 15 عاماً. نقدم مشاريع سكنية فاخرة بأعلى معايير الجودة.
+                    </p>
+                    <div class="footer-registration">
+                        <i class="fas fa-file-alt"></i>
+                        <span>سجل تجاري: <strong>4030399379</strong></span>
+                    </div>
+                    <div class="footer-social">
+                        <a href="#" class="social-link" aria-label="TikTok">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <i class="fab fa-x-twitter"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="YouTube">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="footer-column footer-contact">
+                    <h4 class="footer-column-title">تواصل معنا</h4>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>جدة 23623، حي المحمدية 3591، JEMB87648764</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div class="phone-numbers">
+                            <a href="tel:0509509022">0509509022</a>
+                            <a href="tel:0540005534">0540005534</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-whatsapp"></i>
+                        <a href="https://wa.me/966509509022">واتساب: 0509509022</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:info@algzali.com">info@algzali.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-comment-dots"></i>
+                        <a href="tel:0540005534">للاقتراحات: 0540005534</a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-column footer-links">
+                    <h4 class="footer-column-title">روابط سريعة</h4>
+                    <ul class="footer-links-list">
+                        <li><a href="projects.html">المشاريع</a></li>
+                        <li><a href="sold-projects.html">المشاريع المباعة</a></li>
+                        <li><a href="under-construction.html">مشاريع تحت التنفيذ</a></li>
+                        <li><a href="gallery.html">معرض الصور والفيديوهات</a></li>
+                        <li><a href="calculator.html">حاسبة التمويل</a></li>
+                        <li><a href="#">المدونة</a></li>
+                    </ul>
+                </div>
+
+                <!-- Districts -->
+                <div class="footer-column footer-districts">
+                    <h4 class="footer-column-title">الأحياء</h4>
+                    <ul class="footer-links-list">
+                        <li><a href="#">حي الريان</a></li>
+                        <li><a href="#">حي الصفا</a></li>
+                        <li><a href="#">حي السندس</a></li>
+                        <li><a href="#">حي الزهراء</a></li>
+                        <li><a href="#">حي النعيم</a></li>
+                        <li><a href="#">حي السلامة</a></li>
+                        <li><a href="#">سنتر البوادي</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Newsletter Section -->
+        <div class="footer-newsletter">
+            <div class="footer-container">
+                <div class="newsletter-content">
+                    <h4 class="newsletter-title">اشترك في النشرة البريدية</h4>
+                    <p class="newsletter-text">احصل على آخر العروض والأخبار مباشرة في بريدك</p>
+                </div>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="أدخل بريدك الإلكتروني" class="newsletter-input" required>
+                    <button type="submit" class="newsletter-btn">
+                        <span>اشترك</span>
+                        <i class="fas fa-arrow-left"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Bottom Bar -->
+        <div class="footer-bottom">
+            <div class="footer-container">
+                <div class="footer-bottom-links">
+                    <a href="#">من نحن</a>
+                    <a href="#">تواصل معنا</a>
+                    <a href="districts.html">الأحياء</a>
+                </div>
+                <div class="footer-copyright">
+                    © 2025 شركة الغزالي للتطوير العقاري. جميع الحقوق محفوظة.
+                </div>
+            </div>
+        </div>
+
+        <!-- Back to Top Button -->
+        <button class="back-to-top" id="backToTop" aria-label="Back to top">
+            <i class="fas fa-arrow-up"></i>
+        </button>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="calculator.js"></script>
+</body>
+</html>
+
